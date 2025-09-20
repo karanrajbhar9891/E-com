@@ -1,3 +1,8 @@
+import { Globe } from "@/components/ui/globe";
+
 export default function Home() {
-  return <div>hello</div>;
+  return <div>
+    hello
+    <Globe />
+    </div>;
 }
